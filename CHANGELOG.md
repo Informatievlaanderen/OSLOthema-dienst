@@ -22,6 +22,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Transactie VOC: Empty `definition-nl` values
 
 ### Added
-- Add Enum StatusVlaamseCode
-- Add Enum StatusVlaamseFase
-- Add Enum StatusEDRL
+- Transactie VOC: Add Enum StatusVlaamseCode
+- Transactie VOC: Add Enum StatusVlaamseFase
+- Transactie VOC: Add Enum StatusEDRL
